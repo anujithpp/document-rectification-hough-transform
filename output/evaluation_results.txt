@@ -1,0 +1,25 @@
+DOCUMENT RECTIFICATION EVALUATION REPORT
+Input Image: input/document.jpg (3456x4608)
+Parameters: rho_res=1.0 px, theta_res=1.0 deg, threshold=81
+Manual Hough lines: 27
+OpenCV Hough lines: 122 raw, 36 deduplicated
+
+Ground-Truth Corners (TL, TR, BR, BL):
+  TL: (794.88, 812.16)
+  TR: (2839.68, 766.08)
+  BR: (3047.04, 3830.40)
+  BL: (748.80, 3876.48)
+
+====================================================================
+CORNER DETECTION ERROR COMPARISON (Euclidean Distance in Pixels)
+====================================================================
+Metric               |    Manual Hough (px) |    OpenCV Hough (px)
+--------------------------------------------------------------------
+Top-Left             |                32.64 |                32.64
+Top-Right            |                38.32 |                38.32
+Bottom-Right         |               194.10 |               194.10
+Bottom-Left          |               211.71 |               211.71
+--------------------------------------------------------------------
+Mean Error           |               119.19 |               119.19
+RMSE                 |               145.80 |               145.80
+====================================================================
